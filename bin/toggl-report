@@ -76,8 +76,3 @@ timew_to_odoo convert \
     --snap "$SNAP" -te "$EXCLUDE" --merge \
     "$CONVERTER"
 
-# Keep the output readable when launched from a desktop entry.
-if [ -t 0 ]; then
-    printf '\nPress enter to close... '
-    read -r _ || true
-fi
