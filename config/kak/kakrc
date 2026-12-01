@@ -5,6 +5,10 @@ evaluate-commands %sh{
 eval %sh{kak-lsp}
 source ~/.config/kak/lsp.kak
 
+eval %sh{ kak-tree-sitter -dks --init $kak_session }
+
+source ~/.config/kak/zine.kak
+
 # Plug
 source "%val{config}/plugins/plug.kak/rc/plug.kak"
 plug "andreyorst/plug.kak" noload

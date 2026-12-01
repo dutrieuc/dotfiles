@@ -29,15 +29,13 @@
         path: config/foot/foot.ini
     ~/.config/broot/conf.hjson:
         path: config/broot/conf.hjson
-    ~/.config/kak/kakrc:
-        path: config/kak/kakrc
-        force: true
-    ~/.config/kak/lsp.kak:
-        path: config/kak/lsp.kak
-        force: true
-    ~/.config/kak/colors/:
-        path: themes/kakoune/colors/*
+    ~/.config/kak-tree-sitter/config.toml:
+        path: config/kak-tree-sitter/config.toml
+    ~/.config/kak/:
+        path: config/kak/*
         glob: true
+        force: true
+        exclude: [config/kak/plugins]
     ~/.config/kak/plugins/plug.kak/:
         path: config/kak/plugins/plug.kak/
     ~/.config/pycodestyle:
@@ -74,3 +72,4 @@
     - ~/.config/kak/plugins/
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
+    - [ktsctl sync -a, Installing tree-sitter grammar]
