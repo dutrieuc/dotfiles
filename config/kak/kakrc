@@ -3,6 +3,7 @@ evaluate-commands %sh{
     kcr init kakoune
 }
 eval %sh{kak-lsp}
+source ~/.config/kak/lsp.kak
 
 # Plug
 source "%val{config}/plugins/plug.kak/rc/plug.kak"

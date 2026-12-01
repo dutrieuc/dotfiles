@@ -29,10 +29,11 @@
         path: config/foot/foot.ini
     ~/.config/broot/conf.hjson:
         path: config/broot/conf.hjson
-    ~/.config/kak-lsp/kak-lsp.toml:
-        path: config/kak-lsp/kak-lsp.toml
     ~/.config/kak/kakrc:
         path: config/kak/kakrc
+        force: true
+    ~/.config/kak/lsp.kak:
+        path: config/kak/lsp.kak
         force: true
     ~/.config/kak/colors/:
         path: themes/kakoune/colors/*
