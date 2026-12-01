@@ -1,4 +1,4 @@
-sudo pacman -Syu base-devel kakoune ripgrep fd bat ttf-meslo-nerd-font-powerlevel10k crystal shards jq broot fzf gnome-keyring libsecret yay python-lsp-black
+sudo pacman -Syu base-devel kakoune ripgrep fd bat ttf-meslo-nerd-font-powerlevel10k crystal shards jq broot fzf zsh-syntax-highlighting gnome-keyring libsecret yay python-lsp-black
 yay -S lemminx catppuccin-gtk-theme-mocha kvantum-theme-catppuccin-git catppuccin-cursors-mocha 
 
 # TODO in pamac pip install python-lsp-server python-lsp-black pyflakes mccabe pycodestyle rope

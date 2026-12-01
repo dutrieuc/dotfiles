@@ -203,3 +203,6 @@ if [[ -z $SSH_AUTH_SOCK ]]; then
 fi
 
 source /home/cdutrieux/.config/broot/launcher/bash/br
+
+# Syntax highlighting (must stay at the end of .zshrc)
+[[ -r /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
