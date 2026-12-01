@@ -1,11 +1,11 @@
 set $mode_timesheet "\
-<span foreground='$base0A'></span>  \
-<span foreground='$base05'> \
-<span foreground='$base0A'>(<b>r</b>)</span>esume \
-<span foreground='$base0A'>(<b>s</b>)</span>top \
-<span foreground='$base0A'>(<b>u</b>)</span>pload \
-<span foreground='$base0A'>(<b>m</b>)</span>onthly report \
-<span foreground='$base0A'>(<b>w</b>)</span>ebapp \
+<span foreground='$yellow'></span>  \
+<span foreground='$text'> \
+<span foreground='$yellow'>(<b>r</b>)</span>esume \
+<span foreground='$yellow'>(<b>s</b>)</span>top \
+<span foreground='$yellow'>(<b>u</b>)</span>pload \
+<span foreground='$yellow'>(<b>m</b>)</span>onthly report \
+<span foreground='$yellow'>(<b>w</b>)</span>ebapp \
 </span>"
 
 mode --pango_markup $mode_timesheet {

@@ -1,15 +1,19 @@
-background-color=#282a36
-text-color=#f8f8f2
-border-color=#282a36
+# Catppuccin Mocha
+# Taken and adapted from
+# <https://github.com/catppuccin/mako/blob/92844f144e72f2dc8727879ec141ffdacf3ff6a1/themes/catppuccin-mocha/catppuccin-mocha-mauve>
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#cba6f7
+progress-color=over #313244
 
 [urgency=low]
-border-color=#62d6e8
+border-color=#94e2d5
 
 [urgency=normal]
-border-color=#f1fa8c
+border-color=#cba6f7
 
 [urgency=high]
-border-color=#ff5555
+border-color=#fab387
 
 [mode=do-not-disturb]
 invisible=1

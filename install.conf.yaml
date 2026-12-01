@@ -23,8 +23,6 @@
         force: true
     ~/.config/fontconfig/fonts.conf:
         path: config/fontconfig/fonts.conf
-    ~/.config/alacritty/alacritty.yml:
-        path: config/alacritty/alacritty.yml
     ~/.config/foot/foot.ini:
         path: config/foot/foot.ini
     ~/.config/broot/conf.hjson:
@@ -59,7 +57,7 @@
     ~/.config/kanata/:
         path: config/kanata/
     ~/.config/rofi/config.rasi:
-        path: themes/rofi/theme/config1.rasi
+        path: config/rofi/config.rasi
 
     ~/.config/spotifyd/spotifyd.conf:
         path: config/spotifyd/spotifyd.conf

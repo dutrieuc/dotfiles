@@ -5,7 +5,7 @@
 # Read `man 5 sway` for a complete reference.
 
 # styles - set the folder for your theme defination file
-include $HOME/.dotfiles/themes/base16-sway/themes/base16-dracula.config
+include $HOME/.config/sway/themes/catppuccin-mocha.config
 include $HOME/.config/sway/template
 
 #theme variables

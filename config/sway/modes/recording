@@ -1,6 +1,6 @@
-set $mode_recording "<span foreground='$base0A'></span>  \
-<span foreground='$base05'><b>Record</b></span> <span foreground='$base0A'>(<b>r</b>)</span> \
-<span foreground='$base05'>+ [<span foreground='$base0A'><b>Shift</b></span> for  ]</span>"
+set $mode_recording "<span foreground='$yellow'></span>  \
+<span foreground='$text'><b>Record</b></span> <span foreground='$yellow'>(<b>r</b>)</span> \
+<span foreground='$text'>+ [<span foreground='$yellow'><b>Shift</b></span> for  ]</span>"
 
 set $recorder $HOME/.config/sway/scripts/recorder.sh
 

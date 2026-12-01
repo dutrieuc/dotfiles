@@ -1,11 +1,11 @@
 set $mode_shutdown "\
-<span foreground='$base0A'></span>  \
-<span foreground='$base05'> \
-<span foreground='$base0A'>(<b>l</b>)</span>lock \
-<span foreground='$base0A'>(<b>e</b>)</span>logout \
-<span foreground='$base0A'>(<b>r</b>)</span>reboot \
-<span foreground='$base0A'>(<b>s</b>)</span>suspend \
-<span foreground='$base0A'>(<b>h</b>)</span>shutdown \
+<span foreground='$yellow'></span>  \
+<span foreground='$text'> \
+<span foreground='$yellow'>(<b>l</b>)</span>lock \
+<span foreground='$yellow'>(<b>e</b>)</span>logout \
+<span foreground='$yellow'>(<b>r</b>)</span>reboot \
+<span foreground='$yellow'>(<b>s</b>)</span>suspend \
+<span foreground='$yellow'>(<b>h</b>)</span>shutdown \
 </span>"
 
 set $purge_cliphist [ $purge_cliphist_logout == 'true' ] && rm -f $HOME/.cache/cliphist/db || exit 0

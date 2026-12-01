@@ -1,33 +1,28 @@
 
-set $gtk-theme Dracula
+set $gtk-theme catppuccin-mocha-mauve-standard+default
 set $icon-theme Papirus-Dark-Maia
 set $cursor-theme xcursor-breeze
 set $gui-font Roboto 11
 set $term-font RobotoMono Nerd Font 14
-set $kvantum-theme Dracula
+set $kvantum-theme catppuccin-mocha-mauve
 
 set $gnome-schema org.gnome.desktop.interface
 
 exec_always {
-    gsettings set $gnome-schema gtk-theme 'Dracula'
-#    gsettings set $gnome-schema icon-theme 'Dracula'
-    gsettings set $gnome-schema cursor-theme 'Dracula'
+    gsettings set $gnome-schema gtk-theme 'catppuccin-mocha-mauve-standard+default'
+    gsettings set $gnome-schema cursor-theme 'catppuccin-mocha-dark-cursors'
     gsettings set $gnome-schema font-name 'Mononoki'
 }
 
-#$color0
-set $background-color $color0
-#$color6
-set $text-color $color6
-#color1
-set $selection-color $color1
-#color12
-set $accent-color $color12
+set $background-color $base
+set $text-color       $text
+set $selection-color  $surface1
+set $accent-color     $mauve
 
-# Property Name         Border  BG      Text    Ind     Child Border
-client.focused          $base05 $base0D $base00 $base0D $base0D
-client.focused_inactive $base01 $base01 $base05 $base03 $base01
-client.unfocused        $base01 $base00 $base05 $base01 $base01
-client.urgent           $base08 $base08 $base00 $base08 $base08
-client.placeholder      $color0 $color0 $color5 $color0 $color0
-client.background       $color7
+# Property Name          Border    BG        Text   Ind        Child Border
+client.focused           $mauve    $mauve    $crust $rosewater $mauve
+client.focused_inactive  $overlay0 $surface0 $text  $rosewater $overlay0
+client.unfocused         $overlay0 $base     $text  $rosewater $overlay0
+client.urgent            $peach    $base     $peach $overlay0  $peach
+client.placeholder       $overlay0 $base     $text  $overlay0  $overlay0
+client.background        $base

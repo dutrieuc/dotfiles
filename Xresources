@@ -46,24 +46,28 @@ URxvt.color246: #a89984
 URxvt.color248: #bdae93
 URxvt.color250: #d5c4a1
 
-*.foreground: #F8F8F2
-*.background: #282A36
-*.color0:     #282A36
-*.color8:     #4D4D4D
-*.color1:     #FF5555
-*.color9:     #FF6E67
-*.color2:     #50FA7B
-*.color10:    #5AF78E
-*.color3:     #F1FA8C
-*.color11:    #F4F99D
-*.color4:     #BD93F9
-*.color12:    #CAA9FA
-*.color5:     #FF79C6
-*.color13:    #FF92D0
-*.color6:     #8BE9FD
-*.color14:    #9AEDFE
-*.color7:     #BFBFBF
-*.color15:    #E6E6E6
+! Catppuccin Mocha
+! Taken and adapted from
+! <https://github.com/catppuccin/xresources/blob/41afcd788311ea2fce124029d9a02e2d65e0b3e6/themes/mocha.Xresources>
+*.foreground:  #cdd6f4
+*.background:  #1e1e2e
+*.cursorColor: #f5e0dc
+*.color0:      #45475a
+*.color8:      #585b70
+*.color1:      #f38ba8
+*.color9:      #f38ba8
+*.color2:      #a6e3a1
+*.color10:     #a6e3a1
+*.color3:      #f9e2af
+*.color11:     #f9e2af
+*.color4:      #89b4fa
+*.color12:     #89b4fa
+*.color5:      #f5c2e7
+*.color13:     #f5c2e7
+*.color6:      #94e2d5
+*.color14:     #94e2d5
+*.color7:      #bac2de
+*.color15:     #a6adc8
 
 
 Xcursor.theme: xcursor-breeze
