@@ -35,7 +35,7 @@ plug "kkga/foot.kak"
 
 # --- Options
 # Theme
-colorscheme dracula
+colorscheme catppuccin_mocha
 
 # plug "alexherbo2/show-characters.kak" %{
 #     show-characters

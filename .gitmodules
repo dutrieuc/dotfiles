@@ -5,9 +5,6 @@
 [submodule "themes/dunst"]
 	path = themes/dunst
 	url = https://github.com/dracula/dunst.git
-[submodule "themes/kakoune"]
-	path = themes/kakoune
-	url = git@github.com:dracula/kakoune.git
 [submodule "themes/rofi"]
 	path = themes/rofi
 	url = https://github.com/dracula/rofi
